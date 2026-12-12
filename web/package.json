@@ -93,7 +93,7 @@
     "@storybook/addon-a11y": "^10.4.6",
     "@storybook/addon-docs": "^10.4.6",
     "@storybook/addon-links": "^10.4.6",
-    "@storybook/nextjs": "^10.4.6",
+    "@storybook/nextjs": "^11.0.5",
     "@svgr/webpack": "8.1.0",
     "@testing-library/react": "^16.3.0",
     "@types/jest": "^30.0.0",
